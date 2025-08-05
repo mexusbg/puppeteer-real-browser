@@ -41,7 +41,7 @@
     "chrome-launcher": "^1.2.0",
     "ghost-cursor": "^1.4.1",
     "puppeteer-extra": "^3.3.6",
-    "rebrowser-puppeteer-core": "^24.8.1",
+    "rebrowser-playwright-core": "^1.52.0",
     "tree-kill": "^1.2.2",
     "xvfb": "^0.4.0"
   },
